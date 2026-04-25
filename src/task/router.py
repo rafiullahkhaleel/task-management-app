@@ -7,3 +7,9 @@ task_router = APIRouter(prefix="/tasks")
 @task_router.post("/create")
 def create_task(body:TaskSchema,db = Depends(get_db)):
     return controller.create_task(body,db)
+
+
+
+@task_router.get("/get")
+def get_task(db = Depends(get_db)):
+    return controller.get_task(db)
