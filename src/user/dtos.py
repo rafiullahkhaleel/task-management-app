@@ -5,3 +5,7 @@ class UserSchema(BaseModel):
     username: str
     password: str
     email: str
+
+class UserLoginSchema(BaseModel):
+    username: str
+    password: str
