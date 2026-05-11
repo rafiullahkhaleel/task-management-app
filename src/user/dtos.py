@@ -9,3 +9,13 @@ class UserSchema(BaseModel):
 class UserLoginSchema(BaseModel):
     username: str
     password: str
+
+
+class UserResponseSchema(BaseModel):
+    id: int
+    name: str
+    username: str
+    email: str
+
+    class Config:
+        orm_mode = True    
